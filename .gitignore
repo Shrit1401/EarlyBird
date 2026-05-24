@@ -1,0 +1,26 @@
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and generated data
+config/local.yaml
+data/raw/
+data/processed/
+reports/
+
+# Frontend dependencies and build output
+dashboard/node_modules/
+dashboard/dist/
+dashboard/*.tsbuildinfo
+
+# Logs and temp files
+*.log
+tmp/
+temp/

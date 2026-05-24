@@ -1,0 +1,36 @@
+# Copy to config/local.yaml and fill keys as needed.
+
+http:
+  # Used for SEC and general API calls.
+  user_agent: "EarlyBird/0.1 (local dev; contact: you@example.com)"
+
+sam:
+  api_key: ""
+
+market_data:
+  polygon_api_key: ""
+  fmp_api_key: ""
+
+run:
+  lookback_days_usaspending: 30
+  lookback_days_sam: 7
+  min_award_amount_usd: 1000000
+  max_award_amount_usd: 100000000
+
+investability:
+  reject_otc: true
+  min_avg_dollar_volume_30d: 100000
+  min_share_price: 1.0
+  max_bid_ask_spread: 0.05
+  max_market_cap: 10000000000
+  min_score: 70
+
+signal:
+  min_signal_score: 70
+  max_daily_watchlist: 25
+
+news:
+  # v0 guardrail so the run finishes.
+  max_tickers_per_run: 5
+  gdelt_lookback_days: 7
+  gdelt_max_records: 10

@@ -1,0 +1,11 @@
+recipient_pattern,ticker,parent_company,confidence,source,notes
+# Patterns should be written in the same style as recipient names (will be normalized).
+CGI FEDERAL,GIB,CGI INC,95,manual,known federal subsidiary
+LEIDOS,LDOS,LEIDOS HOLDINGS,95,manual,direct
+BOOZ ALLEN HAMILTON,BAH,BOOZ ALLEN HAMILTON HOLDING,95,manual,direct
+GENERAL DYNAMICS INFORMATION TECHNOLOGY,GD,GENERAL DYNAMICS,95,manual,subsidiary
+KBR WYLE,KBR,KBR INC,95,manual,subsidiary
+WIDEPOINT,WYY,WIDEPOINT,95,manual,subsidiary
+MAXIMUS FEDERAL SERVICES,MMS,MAXIMUS,95,manual,subsidiary
+THE GEO GROUP,GEO,GEO GROUP,100,manual,direct
+CORECIVIC,CXW,CORECIVIC,100,manual,direct
